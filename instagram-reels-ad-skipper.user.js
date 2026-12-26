@@ -1,7 +1,7 @@
 // ==UserScript==
-// @name         Instagram Reels Ad Skipper
+// @name         Instagram Reels Adblock
 // @namespace    https://github.com/vexxowo
-// @version      1.0.1
+// @version      1.0.2
 // @description  Detects sponsored/ad reels (video or image) in the Instagram Reels feed and instantly skips past them
 // @author       vexxowo
 // @icon         https://static.cdninstagram.com/rsrc.php/y4/r/QaBlI0OZiks.ico
