@@ -1,4 +1,4 @@
-# Instagram Reels Ad Skipper
+# Instagram Reels Adblock
 
 A userscript that detects sponsored/ad content in the Instagram Reels feed — video or image — and instantly skips past it.
 
